@@ -26,7 +26,7 @@ function setup() {
 }
 
 function draw() {
-  // Nothing
+  // Nothing butter
 }
 
 function mouseDragged() {
